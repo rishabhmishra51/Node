@@ -1,6 +1,6 @@
 const {MongoClient} = require("mongodb")
 
-const url="mongodb+srv://NodewithMongoDB:8pkKSlfyMhMkatiO@nodewithmongodb.tdjsh4e.mongodb.net/?appName=NodewithMongoDB8pkKSlfyMhMkatiO"
+const url="mongodb+srv://NodewithMongoDB:8pkKSlfyMhMkati"
 
 const client=new MongoClient(url);
 const dbName='HelloWorld'
